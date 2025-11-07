@@ -57,7 +57,7 @@ Models were evaluated using:
 - Factors like rainfall, temperature, and pesticides used had the biggest impact on yield.  
 - The workflow can be reused for other crops or regions with minimal changes.
 
----
+
 
 ## Tools and Libraries
 - **Python**
@@ -66,10 +66,4 @@ Models were evaluated using:
 - **Scikit-learn**, **XGBoost**
 - **Jupyter Notebook**
 
----
 
-## How to Run
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/<your-username>/NovaGreen_Capstone.git
-   cd NovaGreen_Capstone
